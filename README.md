@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm [Your Name] 👋</h1>
+<h1 align="center">Hi, I'm Hollyz 👋</h1>
 <h3 align="center">Machine Learning Enthusiast</h3>
 
 <p align="center">
@@ -12,7 +12,7 @@
 - 🔭 I'm passionate about **Machine Learning** — building models, training networks, and making data tell stories
 - 🌱 Currently deep-diving into deep learning, data analysis, and experimentation
 - 💬 Ask me about anything ML, data science, or Python
-- 📫 Reach me: **[your.email@example.com]**
+- 📫 Reach me: **gidraisa77@gmail.com**
 
 ---
 
