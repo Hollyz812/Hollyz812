@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Hollyz 👋</h1>
+<h1 align="center">Hollyz!</h1>
 <h3 align="center">Machine Learning Enthusiast</h3>
 
 <p align="center">
