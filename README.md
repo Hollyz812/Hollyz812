@@ -2,6 +2,10 @@
 <h3 align="center">Machine Learning Enthusiast</h3>
 
 <p align="center">
+  <img src="https://github.com/user-attachments/assets/d353cf3d-12f3-41b7-8311-734860000e0b" alt="banner" width="680" />
+</p>
+
+<p align="center">
   <em>"Science is elegant."</em>
 </p>
 
